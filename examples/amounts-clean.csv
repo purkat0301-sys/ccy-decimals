@@ -1,0 +1,5 @@
+invoice,currency,amount
+INV-1,EUR,100.00
+INV-2,JPY,1500
+INV-3,BHD,1.250
+INV-4,USD,"1,234.50"

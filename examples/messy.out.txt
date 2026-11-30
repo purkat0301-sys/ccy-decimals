@@ -1,0 +1,5 @@
+5 amount(s): 1 ok, 4 error(s)
+row 2: JPY 1500.5: too-many-decimals (1 written, 0 allowed)
+row 3: USD 10.999: too-many-decimals (3 written, 2 allowed)
+row 4: ZZZ 10.00: unknown-currency
+row 5: XXX 2: no-minor-unit
